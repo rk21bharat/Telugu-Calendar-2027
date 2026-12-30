@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="te"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>తెలుగు క్యాలెండర్ 2027</title>
+<link rel="manifest" href="manifest.json"><meta name="theme-color" content="#7a0c24"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
 <meta name="claude:search" content="A 2027 Telugu calendar and daily panchangam in Telugu and English. Choose a city to see tithi, nakshatram, sunrise, Rahu kalam and festival dates, and find 2027 dates for personal tithi anniversaries.">
 <style>
 :root{--bg:#fbf6ec;--card:#fff;--ink:#2a1a12;--mut:#7a6a5e;--acc:#9b1c31;--gold:#c98a0c;--line:#eadfcb}
@@ -534,4 +535,4 @@ function headerTheme(){const h=document.querySelector('header'),near=[0,1,2].fla
  h.querySelector('h1').textContent=(t?t[3]:'🪔')+' తెలుగు క్యాలెండర్ 2027';
  h.querySelector('p').textContent=t?t[4]:'మీ రోజువారీ పంచాంగం · పండుగలు · శుభాకాంక్షలు';
  h.querySelector('.deco').textContent=t?Array(7).fill(t[3]).join(' '):''}
-</script></body></html>
+</script><script>if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});</script></body></html>
